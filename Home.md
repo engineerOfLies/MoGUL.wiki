@@ -30,6 +30,7 @@ These will be the core graphics libraries of MoGUL.  This will contain resource 
  - mgl_font - provides a resource manager for loading and displaying fonts / support for word wrapping and font effects.
 
 <H3>Extensions</H3>
+The extension libraries are provided to help with many common game engine features.  These have minimal dependencies on each other, but will require the mgl graphics library be set up.
  - mgl_input - provides a platform to customize user controls and handle control events.
     - mgl_combo - provides support to parsing and catching input chains for complex inputs.
  - mgl_audio - provides a resource manager for playing audio clips and music.  Wraps SDL_Mixer.
