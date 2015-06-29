@@ -11,6 +11,8 @@ The graphics system looks for these fields in config:
 
 ##mgl_sprite_init
 The sprite resource manager looks for these fields:
+* **"maxSprites"** - [uint] _1024_ The maximum amount of sprites you want to support at one time.
+* **"defaultFramesPerLine"** - [uint] _16_ The default amount of frames per line sprites 
 
 ###MglSprite
 To load a sprite from config, define a file with these fields:
