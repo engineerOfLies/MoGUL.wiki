@@ -32,6 +32,16 @@ mgl_types also defines a callback type:
 * mgl_callback - Callbacks are (data, function pointer) pairs to be used whenever a callback is appropriate.  mgl_types defines a number of a support functions for the allocation, deletion, copying and setting values of an mgl_callback.
 
 ### mgl_vector
+mgl_vector defines a number of vector types (not to be confused STL vectors) that are commonly used in drawing, physics and game applications.
+* MglVec2D - a 2D vector containing MglFloat values for x,y
+* MglVec3D - a 3D vector containing MglFloat values for x,y,z
+* MglVec4D - a 4D vector containing MglFloat values for x,y,z,w - commonly used as a color value where x=>r, y=>g, z=>b, w=>alpha
+mgl_vector defines a number of functions for each type including:
+* mgl_vec#d(x,y,...) - sets and returns a vector of the dimensions provided.  eg: mgl_vec2d(3,7.8) returns an MglVec2D with values x = 3 and y = 7.8
+* mgl_vec#d_set_angle_by_radians(output,angle) - sets the ouput vector a unit vector rotated to angle provided.
+* mgl_vec2d_angle() - returns the angle of a vector in 2D space.
+* mgl_angle_between_degrees(a,b) - returns the angle between the two angles. Takes into account wraping around 0 and 360
+ * units are degrees
 ### mgl_dict
 ### mgl_rect
 ### mgl_text
