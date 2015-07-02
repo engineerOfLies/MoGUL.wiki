@@ -14,6 +14,22 @@ mgl_types defines basic types:
 * MglSI32 - signed 32 bit integer
 * MglUI64 - unsigned 64 bit integer
 * MglSI64 - signed 64 bit integer
+* MglBool - technically an unsigned 8 bit integer, but additional support to evaluate strings as MglBools
+
+mgl_types also defines some useful constants:
+* MGL_RADTODEG - scaling factor to convert radians to degrees
+* MGL_DEGTORAD - scaling factor to convert degrees to radians
+* MGL_2PI - Pi * 2, a whole circle
+* MGL_EPSILON - a really tiny floating point value used to adjust floating point math to account for precision error.
+
+mgl_types also defines some macros:
+* mgl_random() - returns a random floating point number between 0 and 1 [ahem 'borrowed' from Id Software's Quake 2 source]
+* mgl_crandom() - returns a random floating point number between -1 and 1 [ahem 'borrowed' from Id Software's Quake 2 source]
+* MIN(a,b) - if its not already defined, mgl_types defines the macro that returns the least of two '<' comparable values
+* MAX(a,b) - if its not already defined, mgl_types defines the macro that returns the largest of two '>' comparable values
+
+mgl_types also defines a callback type:
+* mgl_callback - Callbacks are (data, function pointer) pairs to be used whenever a callback is appropriate.  mgl_types defines a number of a support functions for the allocation, deletion, copying and setting values of an mgl_callback.
 
 ### mgl_vector
 ### mgl_dict
