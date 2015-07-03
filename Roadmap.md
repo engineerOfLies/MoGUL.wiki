@@ -40,8 +40,8 @@ mgl_vector defines a number of functions for each type including:
 * mgl_vec#d(x,y,...) - sets and returns a vector of the dimensions provided.  eg: mgl_vec2d(3,7.8) returns an MglVec2D with values x = 3 and y = 7.8
 * mgl_vec#d_set_angle_by_radians(output,angle) - sets the ouput vector a unit vector rotated to angle provided.
 * mgl_vec2d_angle() - returns the angle of a vector in 2D space.
-* mgl_angle_between_degrees(a,b) - returns the angle between the two angles. Takes into account wraping around 0 and 360
- * units are degrees
+* mgl_angle_between_degrees(a,b) - returns the angle between the two angles. Takes into account wrapping around 0 and 360 units are degrees
+
 ### mgl_dict
 ### mgl_rect
 ### mgl_text
@@ -68,5 +68,19 @@ mgl_vector defines a number of functions for each type including:
 ### mgl_parallax
 ### mgl_tileset
 ### mgl_tilemap
+**_TODO_**
+
 ### mgl_mapgen
+**_TODO_**
+
 ### mgl_path
+**_TODO_**
+
+## Mgl UI
+**_TODO_**
+
+### mgl_component
+### mgl_window
+
+# Other Notes
+* I want to switch all config files to list object type at the start.  Ie:  Instead of just jumping into sprite config have the sprite config inside object "sprite", instead of jumping into graphics system data, wrap all of that in the object "graphics_system".  This should allow for def files to be more easily packed within others and to support a little more data validation.
