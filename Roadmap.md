@@ -55,9 +55,32 @@ mgl_vector defines a number of functions for each type including:
 # Graphics Core Libraries
 ## Mgl Graphics
 ### mgl_draw
+Currently supports the rendering of:
+* pixels
+* lines
+* aligned rectangles
+* cirlces
+* bezier curves
+* curved line sequences
+
+**_TODO_**
+* triangles
+
 ### mgl_shape
+provides simple shape information.  Currently only supports line sequences.
+
+**_TODO_**
+* mgl_shape abstraction - meant to be a union of all shape data types
+* Polygons
+
 ### mgl_sprite
 ### mgl_actor
+### mgl_particle
+
+**_TODO_**
+
+mgl_particle will be a lightweight particle effects library.  Particles are simple, non physics interacting special effects.  They can be made with pixels, shapes or even actors.
+
 # Extension Libraries
 ## Mgl Audio
 ### mgl_audio
@@ -72,9 +95,11 @@ mgl_vector defines a number of functions for each type including:
 
 ### mgl_mapgen
 **_TODO_**
+randomly generates tile maps based on settings
 
 ### mgl_path
 **_TODO_**
+provides a threaded path finding system to work with the tile system.  Fed a node map and it will pre-calculate paths and serve up paths on demand.
 
 ## Mgl UI
 **_TODO_**
