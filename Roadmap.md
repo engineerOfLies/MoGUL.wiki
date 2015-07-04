@@ -143,3 +143,4 @@ mgl.h will be interface that simplifies initializing all mgl sub systems.  It wi
 
 # Other Notes
 * I want to switch all config files to list object type at the start.  Ie:  Instead of just jumping into sprite config have the sprite config inside object "sprite", instead of jumping into graphics system data, wrap all of that in the object "graphics_system".  This should allow for def files to be more easily packed within others and to support a little more data validation.
+* I want to setup CMake for this project.
