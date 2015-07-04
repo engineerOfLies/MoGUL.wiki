@@ -28,8 +28,8 @@ mgl_types also defines some macros:
 * MIN(a,b) - if its not already defined, mgl_types defines the macro that returns the least of two '<' comparable values
 * MAX(a,b) - if its not already defined, mgl_types defines the macro that returns the largest of two '>' comparable values
 
-mgl_types also defines a callback type:
-* mgl_callback - Callbacks are (data, function pointer) pairs to be used whenever a callback is appropriate.  mgl_types defines a number of a support functions for the allocation, deletion, copying and setting values of an mgl_callback.
+### mgl_callback
+Callbacks are (data, function pointer) pairs to be used whenever a callback is appropriate.  mgl_types defines a number of a support functions for the allocation, deletion, copying and setting values of an mgl_callback.
 
 ### mgl_vector
 mgl_vector defines a number of vector types (not to be confused STL vectors) that are commonly used in drawing, physics and game applications.
@@ -51,7 +51,28 @@ mgl_vector defines a number of functions for each type including:
 ## Mgl Resource
 ### mgl_resource
 ## Mgl File
+**_TODO_**
+
 ### mgl_file
+**_TODO_**
+mgl_file will provide loading from and saving data to disk in an architecture agnostic format.  Support for loading from compressed files will also be provided. 
+
+## Mgl Config
+The config library is build on Mgl Resource to provide a config file resource manager.  It abstracts parsing multiple config file formats and converts them into the common Mgl Dictionary type, MglDict.
+
+### mgl_config
+The config resource manager.  mgl_config.h is the only file required to include in your project to use it.
+
+### mgl_yaml_parse
+Uses libyaml to parse yaml files into MglDict.
+
+### mgl_json_parse
+Uses libjansson to parse json files into MglDict.
+
+### mgl_xml_parse
+**_TODO_**
+Will use expact to parse xml files into MglDict.
+
 # Graphics Core Libraries
 ## Mgl Graphics
 ### mgl_draw
@@ -75,8 +96,11 @@ provides simple shape information.  Currently only supports line sequences.
 
 ### mgl_sprite
 ### mgl_actor
-### mgl_particle
+### mgl_svg
+**_TODO_**
+Depends on mgl_xml_parse.  Will be a library for loading and rendering SVG files.
 
+### mgl_particle
 **_TODO_**
 
 mgl_particle will be a lightweight particle effects library.  Particles are simple, non physics interacting special effects.  They can be made with pixels, shapes or even actors.
@@ -105,10 +129,14 @@ provides a threaded path finding system to work with the tile system.  Fed a nod
 **_TODO_**
 
 ### mgl_component
+A widget library for building window components such as labels, buttons, lists, sliders, etc
+
 ### mgl_window
+A window rendering stack.  Windows will contain component contexts for drawing widgets and provide means to catch user input
 
 # MGL
 **_TODO_**
+
 ## mgl.h
 **_TODO_**
 mgl.h will be interface that simplifies initializing all mgl sub systems.  It will wrap all mgl_*_init() functions in one central mgl_init();
