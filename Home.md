@@ -2,6 +2,7 @@ Welcome to the MoGUL wiki!
 Mosaic Game Utility Library. A suite of libraries designed to facilitate game programming. Taken as a whole it will be a comprehensive game engine library.
 MoGUL is written in C with the goal of providing bindings to popular languages. As it is written it can be included natively in any C based language (C, C++, Obj-C)
 
+For Source Code see [git repo](https://github.com/engineerOfLies/MoGUL)
 For Code documentation see [Code Dox](http://engineeroflies.github.io/MoGUL/index.html)
 
 # Libraries
