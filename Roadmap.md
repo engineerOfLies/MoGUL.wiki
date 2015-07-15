@@ -111,11 +111,24 @@ mgl_particle will be a lightweight particle effects library.  Particles are simp
 ### mgl_music
 ### mgl_sound
 ## Mgl Level
+### mgl_camera
+ * MglCamera - The 2D "camera" is a rectangle that keeps track of a rendering context.  Support for multiple cameras is provided if your project has a need.  Provides a position mutation function so anything be drawn relative to the camera position.
 ### mgl_level
+* MglLevel - The Mogul library's level system is meant to work for a variety of game types.  The level type is built from layers that can be made of tilemaps, parallax backgrounds, flat images or collision spaces.  
+
 ### mgl_parallax
+ * MglParallax - A system that can layer multiple background images and adjust positions relative to each other and the camera position.  This allows you to create the illusion that some background images are further away than the foreground.
+
 ### mgl_tileset
+ * MglTileSet - A set of tile data that will be used in the tile map.  Tilesets allow you specify default tile size and specify some tiles as taking up more than one tile space.
+
 ### mgl_tilemap
+ * MglTileMap - System supports an array of tiles that reference the tileset.  The tilemap is what is used to draw a tile-based level and will be used to provide collision masks to the collision context
+
+### mgl_collision
 **_TODO_**
+
+ * MglCollision - Wrapper for a Chipmunk physics space.  One of the types that will be available for a level layer.  
 
 ### mgl_mapgen
 **_TODO_**
@@ -124,6 +137,26 @@ randomly generates tile maps based on settings
 ### mgl_path
 **_TODO_**
 provides a threaded path finding system to work with the tile system.  Fed a node map and it will pre-calculate paths and serve up paths on demand.
+
+## Mgl Entity
+**_TODO_**
+The entity framework provided for the Mogul Library will support basic entity / level integration, support for custom callbacks for entity events (thinking, touching, taking damage, pre- and post- physics processing) as well as any extra data your game require as a dictionary or a void pointer.
+
+### mgl_entity
+**_TODO_**
+The Mogul Entity is the generic entity type that all game entities will be made of.
+
+### mgl_projectile
+**_TODO_**
+Projectiles are provided as a common entity type that is used in many games.
+
+### mgl_static_entity
+**_TODO_**
+Static entities will be level based entities that provide support for common objects like player spawn points, event triggers, doors, switches, level exits, traps and containers (Chests)
+
+### mgl_pickup
+**_TODO_**
+Pickup entities are for the types of entities that go away when picked up.
 
 ## Mgl UI
 **_TODO_**
