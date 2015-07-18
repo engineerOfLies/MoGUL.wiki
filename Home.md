@@ -18,7 +18,7 @@ These libraries provide useful utility for the C language that the rest of MoGUL
     * mgl_text - support for finite length strings. Used frequently in config
 * mgl_logger - a simple logger with support for different logging levels. Support for logging in a separate thread.
 * mgl_resource - a resource manager "class" that allows the automatic tracking of use and cleaning up of any type of "resource" such as image or audio files or in-project constructs such as entities and windows.
-mgl_config - a config file parser and resource manager. Will support xml, json and yaml when complete. Converts config files to MglDict.
+* mgl_config - a config file parser and resource manager. Will support xml, json and yaml when complete. Converts config files to MglDict.
     * mgl_json_parse - translation from libjansson json_t to mgl_dict
     * mgl_yaml_parse - yaml parser using libyaml, parses it to mgl_dict
     * mgl_xml_parse - [in progress] - xml parser using expat, parses it to mgl_dict
