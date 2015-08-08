@@ -22,6 +22,7 @@ These libraries provide useful utility for the C language that the rest of MoGUL
     * mgl_json_parse - translation from libjansson json_t to mgl_dict
     * mgl_yaml_parse - yaml parser using libyaml, parses it to mgl_dict
     * mgl_xml_parse - [in progress] - xml parser using expat, parses it to mgl_dict
+    * mgl_save - converts MglDict to json or a custom binary format and saves it to disk.  Can be loaded seamlessly by mgl_config
 
 <H3>MoGUL Graphics</H3>
 These will be the core graphics libraries of MoGUL.  This will contain resource managers for resources typically used in game programming.
